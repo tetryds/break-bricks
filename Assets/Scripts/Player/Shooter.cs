@@ -27,7 +27,7 @@ namespace Bricks.Player
 
             Rigidbody spanwed = Instantiate(ammo, fireRay.origin, Quaternion.LookRotation(fireRay.direction));
 
-            spanwed.velocity = fireRay.direction * speed;
+            spanwed.linearVelocity = fireRay.direction * speed;
         }
     }
 }

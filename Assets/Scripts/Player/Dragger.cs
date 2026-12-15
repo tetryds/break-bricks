@@ -95,7 +95,7 @@ namespace Bricks.Player
 
             //rb.AddForce(-rb.velocity * dampingForce, ForceMode.VelocityChange);
             rb.angularVelocity *= 1f / (dampenRotation + 1f);
-            rb.velocity *= 1f / (dampenScale + 1f);
+            rb.linearVelocity *= 1f / (dampenScale + 1f);
 
             previousForcePos = forcePos;
         }
